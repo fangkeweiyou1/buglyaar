@@ -1,0 +1,3 @@
+rootProject.name = "JetinnoBugglyaar"
+include ':app'
+include ':buglyaar'
